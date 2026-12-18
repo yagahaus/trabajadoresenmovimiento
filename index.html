@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delegación Municipal de Trabajadores y Productores en Movimiento Salina Cruz | Ing. Hugo Álvarez Carbajal</title>
+  <meta
+    name="description"
+    content="Delegación Municipal de Trabajadores y Productores en Movimiento en Salina Cruz. Conoce el manifiesto en favot de las y los trabajadores y productores del puerto de Salina Cruz del Ing. Hugo Álvarez Carbajal y súmate a nuestra red."
+  />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Ing. Hugo Álvarez Carbajal" />
+  <meta name="theme-color" content="#ff7700" />
+  <link rel="canonical" href="https://delegacionmpaltypmc.salinacruz.org/" />
+
+  <!-- Favicon SVG en carpeta assets -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" sizes="any" />
+
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Trabajadores y Productores en Movimiento • Salina Cruz" />
+  <meta property="og:title" content="Ing. Hugo Álvarez Carbajal | Delegación Municipal de Trabajadores y Productores en Movimiento" />
+  <meta
+    property="og:description"
+    content="La cultura del esfuerzo que pone a Salina Cruz en movimiento. Lee el manifiesto y vincúlate."
+  />
+  <meta property="og:url" content="https://delegacionmpaltypmc.salinacruz.org/" />
+  <meta property="og:image" content="https://delegacionmpaltypmc.salinacruz.org/assets/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Delegación Municipal de Trabajadores y Productores en Movimiento Salina Cruz" />
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ing. Hugo Álvarez Carbajal | Delegación Municipal de Trabajadores y Productores en Movimiento" />
+  <meta
+    name="twitter:description"
+    content="La cultura del esfuerzo que pone a Salina Cruz en movimiento. Lee el manifiesto y vincúlate."
+  />
+  <meta name="twitter:image" content="https://delegacionmpaltypmc.salinacruz.org/assets/og-image.jpg" />
+
+  <!-- Datos Estructurados JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Ing. Hugo Álvarez Carbajal | Delegación Municipal de Trabajadores y Productores en Movimiento",
+    "description": "Delegación Municipal de Trabajadores y Productores en Movimiento en Salina Cruz, Oaxaca.",
+    "url": "https://delegacionmpaltypmc.salinacruz.org/",
+    "inLanguage": "es-MX",
+    "image": "https://delegacionmpaltypmc.salinacruz.org/assets/og-image.jpg",
+    "about": {
+      "@type": "Person",
+      "name": "Ing. Hugo Álvarez Carbajal",
+      "jobTitle": "Delegado Municipal de Trabajadores y Productores en Movimiento en Salina Cruz",
+      "url": "https://delegacionmpaltypmc.salinacruz.org/",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Salina Cruz",
+        "addressRegion": "Oaxaca",
+        "addressCountry": "MX"
+      }
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --naranja-base: #ff7700;
+      --naranja-claro: #ffaa00;
+      --blanco: #ffffff;
+      --oscuro: #181818;
+      --font-main: 'Montserrat', sans-serif;
+      --font-mono: 'Space Mono', monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-main);
+      background-color: var(--blanco);
+      color: var(--oscuro);
+      overflow-x: hidden;
+      line-height: 1.5;
+    }
+
+    /* ==========================================
+       NAVBAR PERSONALIZADO: DEGRADADO NARANJA + GLOW CÁLIDO
+       ========================================== */
+    .navbar-custom {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1200;
+      width: min(94vw, 760px);
+      padding: 10px 26px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #ff7700 0%, #ffaa00 100%);
+      border: 1px solid rgba(255, 248, 220, 0.55);
+      box-shadow:
+        0 0 18px rgba(255, 224, 130, 0.65),
+        0 0 34px rgba(255, 170, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+
+    .navbar-custom:hover {
+      transform: translateX(-50%) scale(1.015);
+      box-shadow:
+        0 0 24px rgba(255, 250, 225, 0.92),
+        0 0 44px rgba(255, 200, 90, 0.72);
+    }
+
+    .navbar-left-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hamburger-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border: none;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .hamburger-btn:hover {
+      transform: scale(1.08);
+      background: rgba(255, 255, 255, 0.34);
+      box-shadow: 0 0 12px rgba(255, 252, 220, 0.9);
+    }
+
+    .hamburger-btn svg {
+      width: 17px;
+      height: 17px;
+      display: block;
+    }
+
+    .navbar-brand {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+
+    .navbar-logo {
+      height: 36px;
+      width: auto;
+      display: block;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+    }
+
+    .navbar-brand:hover .navbar-logo {
+      transform: scale(1.1);
+      filter: drop-shadow(0 0 12px rgba(255, 252, 220, 0.95));
+    }
+
+    .navbar-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .navbar-links a {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      transition: background-color 0.25s ease, transform 0.25s ease, text-shadow 0.25s ease;
+    }
+
+    .navbar-links a:hover,
+    .navbar-links a.active {
+      background-color: rgba(255, 255, 255, 0.24);
+      transform: translateY(-1px);
+      text-shadow: 0 0 12px rgba(255, 252, 220, 0.95);
+    }
+
+    @media (max-width: 720px) {
+      .navbar-custom {
+        left: 16px;
+        transform: none;
+        width: fit-content;
+        max-width: calc(100vw - 32px);
+        padding: 7px 14px 7px 10px;
+        gap: 8px;
+      }
+      .navbar-custom:hover {
+        transform: scale(1.02);
+      }
+      .hamburger-btn {
+        display: inline-flex;
+      }
+      .navbar-logo {
+        height: 28px;
+      }
+      .navbar-links {
+        display: none;
+      }
+    }
+
+    /* ==========================================
+       TARJETA FLOTANTE CENTRADA DE SECCIONES (MÓVIL)
+       ========================================== */
+    .nav-card-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 2600;
+      background: rgba(15, 15, 15, 0.68);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.28s ease, visibility 0.28s ease;
+    }
+
+    .nav-card-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .nav-floating-card {
+      position: relative;
+      width: min(92vw, 380px);
+      background: linear-gradient(160deg, #ff7700 0%, #ffaa00 100%);
+      border: 2px solid rgba(255, 252, 220, 0.85);
+      border-radius: 28px;
+      padding: 36px 24px 32px;
+      box-shadow:
+        0 0 28px rgba(255, 224, 130, 0.8),
+        0 20px 50px rgba(0, 0, 0, 0.35);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      text-align: center;
+      transform: scale(0.92) translateY(10px);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-card-overlay.open .nav-floating-card {
+      transform: scale(1) translateY(0);
+    }
+
+    .nav-card-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      background: #ff7700;
+      color: #ffffff;
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 14px rgba(255, 250, 220, 0.75);
+      transition: transform 0.22s ease, background-color 0.22s ease;
+    }
+
+    .nav-card-close:hover {
+      transform: scale(1.1);
+      background: #ffffff;
+      color: #ff7700;
+    }
+
+    .nav-card-title {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 4px;
+    }
+
+    .nav-card-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-card-link {
+      width: 100%;
+      text-align: center;
+      font-family: var(--font-main);
+      font-weight: 800;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.14);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .nav-card-link:hover {
+      transform: scale(1.06) translateY(-2px);
+      background: #ffffff;
+      color: #ff7700;
+      box-shadow: 0 0 20px rgba(255, 255, 240, 0.95);
+    }
+
+    /* ==========================================
+       BLOQUE 1: PORTADA CON FONDO 0.JPEG + DEGRADADO NARANJA
+       ========================================== */
+    .bloque-1 {
+      position: relative;
+      min-height: 100vh;
+      width: 100%;
+      background-color: #ff7700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+      padding: 112px 24px 56px;
+      overflow: hidden;
+    }
+
+    .hero-bg-video {
+      position: absolute;
+      inset: -6%;
+      z-index: 0;
+      background: url('assets/0.jpeg') center / cover no-repeat;
+      animation: heroZoomVideo 16s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    @keyframes heroZoomVideo {
+      0% {
+        transform: scale(1) translate3d(0, 0, 0);
+      }
+      50% {
+        transform: scale(1.11) translate3d(-1.2%, -0.8%, 0);
+      }
+      100% {
+        transform: scale(1.02) translate3d(1%, 0.6%, 0);
+      }
+    }
+
+    .hero-bg-filter {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        linear-gradient(
+          180deg,
+          rgba(255, 170, 0, 0.68) 0%,
+          rgba(255, 119, 0, 0.80) 58%,
+          rgba(168, 62, 0, 0.88) 100%
+        );
+      mix-blend-mode: multiply;
+    }
+
+    .hero-bg-contrast {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: radial-gradient(
+        circle at center,
+        rgba(255, 119, 0, 0.25) 0%,
+        rgba(35, 14, 0, 0.56) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 920px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      text-align: center;
+    }
+
+    .hero-logo-wrap {
+      opacity: 0;
+      transform: translateY(18px) scale(0.95);
+      animation: heroIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
+    }
+
+    .hero-logo-full {
+      width: min(640px, 88vw);
+      max-height: 46vh;
+      height: auto;
+      display: block;
+      filter:
+        drop-shadow(0 6px 24px rgba(0, 0, 0, 0.35))
+        drop-shadow(0 0 22px rgba(255, 250, 220, 0.45));
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+    }
+
+    .hero-logo-wrap:hover .hero-logo-full {
+      transform: scale(1.04) translateY(-3px);
+      filter:
+        drop-shadow(0 8px 28px rgba(0, 0, 0, 0.4))
+        drop-shadow(0 0 30px rgba(255, 253, 224, 0.85));
+    }
+
+    .hero-desc {
+      max-width: 640px;
+      color: #ffffff;
+      font-size: clamp(1rem, 1.55vw, 1.24rem);
+      font-weight: 500;
+      line-height: 1.6;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(16px);
+      animation: heroIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.28s forwards;
+    }
+
+    .hero-cta-wrap {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: heroIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.4s forwards;
+    }
+
+    .btn-hero-vinculate {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 16px 36px;
+      border-radius: 9999px;
+      background-color: #ffffff;
+      color: #ff7700;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: clamp(0.9rem, 1.3vw, 1.05rem);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow:
+        0 0 22px rgba(255, 252, 225, 0.8),
+        0 10px 26px rgba(0, 0, 0, 0.22);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease, background-color 0.3s ease;
+    }
+
+    .btn-hero-vinculate:hover {
+      transform: translateY(-3px) scale(1.05);
+      background-color: #fffaf2;
+      box-shadow:
+        0 0 34px rgba(255, 255, 240, 0.98),
+        0 14px 32px rgba(0, 0, 0, 0.28);
+    }
+
+    .btn-hero-vinculate svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+
+    .btn-hero-vinculate:hover svg {
+      transform: translateY(3px);
+    }
+
+    @keyframes heroIn {
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    /* ==========================================
+       BLOQUE 2: MANIFIESTO + PERFIL CIRCULAR
+       ========================================== */
+    .bloque-2 {
+      background-color: #ffffff;
+      padding: 108px 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .bloque-2-inner {
+      max-width: 1060px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 38px;
+    }
+
+    .perfil-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 20px;
+      text-align: left;
+      padding: 12px 24px 12px 12px;
+      border-radius: 9999px;
+      background: #fff9f2;
+      border: 1px solid rgba(255, 119, 0, 0.22);
+      box-shadow: 0 10px 28px rgba(255, 119, 0, 0.12);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+
+    .perfil-header:hover {
+      transform: translateY(-3px);
+      box-shadow:
+        0 0 24px rgba(255, 170, 0, 0.45),
+        0 14px 32px rgba(255, 119, 0, 0.2);
+    }
+
+    .perfil-ring {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, #ff7700 0%, #ffaa00 55%, #ffe082 100%);
+      box-shadow: 0 0 18px rgba(255, 140, 0, 0.45);
+      flex-shrink: 0;
+      transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease;
+    }
+
+    .perfil-header:hover .perfil-ring {
+      transform: scale(1.08) rotate(3deg);
+      box-shadow: 0 0 28px rgba(255, 170, 0, 0.85);
+    }
+
+    .perfil-avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      background-color: #ffffff;
+    }
+
+    .perfil-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .perfil-nombre {
+      font-weight: 900;
+      font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+      color: var(--oscuro);
+      line-height: 1.15;
+    }
+
+    .perfil-cargo {
+      font-family: var(--font-mono);
+      font-size: clamp(0.72rem, 1.05vw, 0.84rem);
+      font-weight: 700;
+      color: #ff7700;
+      line-height: 1.35;
+    }
+
+    @media (max-width: 600px) {
+      .perfil-header {
+        flex-direction: column;
+        text-align: center;
+        border-radius: 28px;
+        padding: 20px;
+        gap: 14px;
+      }
+    }
+
+    .frase-manifiesto {
+      color: #ff7700;
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), text-shadow 0.35s ease;
+    }
+
+    .frase-manifiesto:hover,
+    .frase-manifiesto:active {
+      animation: bouncePhrase 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+      text-shadow:
+        0 0 14px rgba(255, 170, 0, 0.65),
+        0 0 30px rgba(255, 119, 0, 0.45);
+    }
+
+    @keyframes bouncePhrase {
+      0% { transform: translateY(0) scale(1); }
+      30% { transform: translateY(-12px) scale(1.03); }
+      55% { transform: translateY(3px) scale(0.99); }
+      80% { transform: translateY(-5px) scale(1.01); }
+      100% { transform: translateY(0) scale(1); }
+    }
+
+    .frase-linea-superior {
+      display: block;
+      font-weight: 800;
+      font-size: clamp(1.35rem, 2.8vw, 2.35rem);
+      line-height: 1.25;
+      margin-bottom: 10px;
+      min-height: 1.25em;
+    }
+
+    .frase-linea-principal {
+      display: block;
+      font-weight: 900;
+      font-size: clamp(2.3rem, 5.8vw, 4.75rem);
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      min-height: 1.15em;
+    }
+
+    .typing-cursor::after {
+      content: "|";
+      display: inline-block;
+      margin-left: 4px;
+      color: #ff7700;
+      animation: blinkCursor 0.6s infinite;
+    }
+
+    .typing-cursor.done::after {
+      display: none;
+    }
+
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .en-movimiento {
+      display: inline-block;
+      background-color: #ff7700;
+      color: #ffffff;
+      padding: 0.04em 0.34em 0.1em;
+      border-bottom: 6px solid #ff7700;
+      border-radius: 8px;
+      margin-left: 0.12em;
+      box-shadow: 0 0 22px rgba(255, 119, 0, 0.45);
+      animation: pulseZoomMovimiento 2.2s ease-in-out infinite;
+    }
+
+    @keyframes pulseZoomMovimiento {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 18px rgba(255, 119, 0, 0.4);
+      }
+      50% {
+        transform: scale(1.07);
+        box-shadow: 0 0 30px rgba(255, 170, 0, 0.8);
+      }
+    }
+
+    .btn-manifiesto-glow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 18px 34px;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #ff7700 0%, #ffaa00 100%);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: clamp(0.85rem, 1.3vw, 1rem);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow:
+        0 0 20px rgba(255, 170, 0, 0.6),
+        0 0 36px rgba(255, 119, 0, 0.45);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+    }
+
+    .btn-manifiesto-glow:hover {
+      transform: translateY(-3px) scale(1.04);
+      box-shadow:
+        0 0 28px rgba(255, 220, 120, 0.9),
+        0 0 46px rgba(255, 119, 0, 0.75);
+    }
+
+    .btn-manifiesto-glow svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      transition: transform 0.3s ease;
+    }
+
+    .btn-manifiesto-glow:hover svg {
+      transform: translateX(4px);
+    }
+
+    /* ==========================================
+       BLOQUE 3: VINCÚLATE (100vh)
+       ========================================== */
+    .bloque-3 {
+      position: relative;
+      width: 100%;
+      min-height: 100vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      background-color: #ff7700;
+    }
+
+    .carousel-bg {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 33.333%;
+      right: 0;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .carousel-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.9s ease;
+      pointer-events: none;
+    }
+
+    .carousel-slide.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .carousel-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transform: scale(1.02);
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .carousel-slide.active img {
+      animation: kenBurnsZoom 8s ease-in-out infinite alternate;
+    }
+
+    .bloque-3:hover .carousel-slide.active img {
+      animation: none;
+      transform: scale(1.12);
+    }
+
+    @keyframes kenBurnsZoom {
+      0% { transform: scale(1.02); }
+      100% { transform: scale(1.09); }
+    }
+
+    .bloque-3-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(
+        to right,
+        #ff7700 0%,
+        #ff7700 33.333%,
+        rgba(255, 119, 0, 0) 58%,
+        rgba(255, 119, 0, 0) 100%
+      );
+    }
+
+    .bloque-3-content {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 80px 36px;
+      display: flex;
+      justify-content: flex-start;
+    }
+
+    .bloque-3-box {
+      max-width: 560px;
+      text-align: left;
+      color: #ffffff;
+    }
+
+    .bloque-3-eyebrow {
+      font-family: var(--font-mono);
+      font-size: clamp(0.85rem, 1.25vw, 1rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .bloque-3-title {
+      font-weight: 900;
+      font-size: clamp(3.2rem, 7.2vw, 6.2rem);
+      line-height: 0.98;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin-bottom: 16px;
+      transition: text-shadow 0.35s ease;
+    }
+
+    .bloque-3:hover .bloque-3-title {
+      text-shadow:
+        0 0 18px rgba(255, 253, 224, 0.85),
+        0 0 36px rgba(255, 220, 130, 0.65);
+    }
+
+    .bloque-3-desc {
+      font-size: clamp(1rem, 1.35vw, 1.15rem);
+      font-weight: 500;
+      line-height: 1.55;
+      color: #ffffff;
+      margin-bottom: 28px;
+      max-width: 480px;
+    }
+
+    .btn-vincular-animado {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 16px 32px;
+      border-radius: 9999px;
+      background-color: #ffffff;
+      color: #ff7700;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: clamp(0.85rem, 1.25vw, 1rem);
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 0 0 22px rgba(255, 250, 225, 0.65);
+      animation: pulseButton 2.4s ease-in-out infinite;
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-vincular-animado:hover {
+      animation: none;
+      transform: scale(1.06);
+      background-color: #fffaf2;
+      box-shadow: 0 0 32px rgba(255, 255, 255, 0.95);
+    }
+
+    .btn-vincular-animado svg {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      transition: transform 0.25s ease;
+    }
+
+    .btn-vincular-animado:hover svg {
+      transform: translateX(5px);
+    }
+
+    @keyframes pulseButton {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+
+    .carousel-controls {
+      position: absolute;
+      bottom: 24px;
+      right: 28px;
+      z-index: 4;
+      display: flex;
+      gap: 10px;
+    }
+
+    .carousel-dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      background: rgba(255, 255, 255, 0.35);
+      cursor: pointer;
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .carousel-dot.active {
+      background: #ff7700;
+      transform: scale(1.25);
+    }
+
+    @media (max-width: 768px) {
+      .bloque-3 {
+        min-height: 100vh;
+        flex-direction: column;
+        justify-content: flex-end;
+      }
+
+      .carousel-bg {
+        left: 0;
+        right: 0;
+        top: 0;
+        height: 68%;
+        bottom: auto;
+      }
+
+      .bloque-3-overlay {
+        background: linear-gradient(
+          to bottom,
+          rgba(255, 119, 0, 0) 0%,
+          rgba(255, 119, 0, 0) 50%,
+          #ff7700 66.666%,
+          #ff7700 100%
+        );
+      }
+
+      .bloque-3-content {
+        width: 100%;
+        padding: 24px 20px 52px;
+        justify-content: center;
+        align-items: flex-end;
+        margin-top: auto;
+      }
+
+      .bloque-3-box {
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .bloque-3-desc {
+        margin-bottom: 20px;
+      }
+
+      .carousel-controls {
+        top: 18px;
+        bottom: auto;
+        right: 50%;
+        transform: translateX(50%);
+      }
+    }
+
+    /* ==========================================
+       FOOTER SIMPLE FONDO #ff7700
+       ========================================== */
+    .footer-simple {
+      background-color: #ff7700;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 64px 24px 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .footer-logo-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+
+    .footer-logo {
+      width: min(320px, 76vw);
+      height: auto;
+      display: block;
+      transform: scale(1.04);
+      filter:
+        drop-shadow(0 0 18px rgba(255, 253, 224, 0.7))
+        drop-shadow(0 0 36px rgba(255, 220, 130, 0.85));
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+    }
+
+    .footer-logo-link:hover .footer-logo {
+      transform: scale(0.96);
+      filter:
+        drop-shadow(0 0 28px rgba(255, 255, 240, 0.98))
+        drop-shadow(0 0 48px rgba(255, 240, 180, 0.85));
+    }
+
+    .footer-copy {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.9);
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR PERSONALIZADO -->
+  <nav class="navbar-custom" aria-label="Navegación principal">
+    <div class="navbar-left-group">
+      <button
+        type="button"
+        id="mobileMenuOpenBtn"
+        class="hamburger-btn"
+        aria-label="Abrir menú de secciones"
+        aria-expanded="false"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="#inicio" class="navbar-brand" aria-label="Inicio - Delegación Municipal de Trabajadores y Productores en Movimiento">
+        <img src="assets/logosmall.svg" alt="Hugo Álvarez - Delegación Municipal" class="navbar-logo" />
+      </a>
+    </div>
+
+    <div class="navbar-links">
+      <a href="#inicio" class="nav-link active">Inicio</a>
+      <a href="manifiesto.html" class="nav-link">Manifiesto</a>
+      <a href="#vinculate" class="nav-link">Vincúlate</a>
+    </div>
+  </nav>
+
+  <!-- TARJETA FLOTANTE CENTRADA DE SECCIONES (MÓVIL) -->
+  <div id="mobileNavOverlay" class="nav-card-overlay" role="dialog" aria-modal="true" aria-label="Menú de secciones">
+    <div class="nav-floating-card">
+      <button type="button" id="mobileNavCloseBtn" class="nav-card-close" aria-label="Cerrar menú">&times;</button>
+      <span class="nav-card-title">Secciones</span>
+      <div class="nav-card-list">
+        <a href="#inicio" class="nav-card-link">Inicio</a>
+        <a href="manifiesto.html" class="nav-card-link">Manifiesto</a>
+        <a href="#vinculate" class="nav-card-link">Vincúlate</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOQUE 1: PORTADA -->
+  <header id="inicio" class="bloque-1">
+    <div class="hero-bg-video" aria-hidden="true"></div>
+    <div class="hero-bg-filter" aria-hidden="true"></div>
+    <div class="hero-bg-contrast" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img
+          src="assets/logofull.svg"
+          alt="Delegación Municipal de Trabajadores y Productores en Movimiento - Salina Cruz"
+          class="hero-logo-full"
+        />
+      </div>
+
+      <p class="hero-desc">
+        Representación territorial y acompañamiento para las trabajadoras, los trabajadores y los productores de Salina Cruz que impulsan nuestra economía local todos los días.
+      </p>
+
+      <div class="hero-cta-wrap">
+        <a href="#vinculate" class="btn-hero-vinculate">
+          <span>Vincúlate</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14"></path>
+            <path d="m19 12-7 7-7-7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- BLOQUE 2: MANIFIESTO -->
+  <section id="manifiesto" class="bloque-2" aria-label="Manifiesto">
+    <div class="bloque-2-inner">
+      <div class="perfil-header">
+        <div class="perfil-ring">
+          <img
+            src="assets/perfil.jpg"
+            alt="Ing. Hugo Álvarez Carbajal"
+            class="perfil-avatar"
+          />
+        </div>
+        <div class="perfil-meta">
+          <p class="perfil-nombre">Ing. Hugo Álvarez Carbajal</p>
+          <p class="perfil-cargo">Delegado Municipal de Trabajadores y Productores en Movimiento &bull; Salina Cruz</p>
+        </div>
+      </div>
+
+      <h1 class="frase-manifiesto" id="fraseManifiestoInteractive" title="Haz clic o pasa el cursor">
+        <span id="typed-line-1" class="frase-linea-superior typing-cursor"></span>
+        <span id="typed-line-2" class="frase-linea-principal typing-cursor done"></span>
+      </h1>
+
+      <a
+        href="manifiesto.html"
+        rel="noopener noreferrer"
+        class="btn-manifiesto-glow"
+      >
+        <span>Leer manifiesto completo</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- BLOQUE 3: VINCÚLATE -->
+  <section id="vinculate" class="bloque-3" aria-label="Trabajadores y Productores en Movimiento Salina Cruz">
+    <div class="carousel-bg" id="heroCarousel">
+      <div class="carousel-slide active">
+        <img src="assets/1.jpeg" alt="Trabajadores y Productores en Movimiento en Salina Cruz 1" loading="eager" />
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/2.jpeg" alt="Trabajadores y Productores en Movimiento en Salina Cruz 2" loading="lazy" />
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/3.jpeg" alt="Trabajadores y Productores en Movimiento en Salina Cruz 3" loading="lazy" />
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/4.jpeg" alt="Trabajadores y Productores en Movimiento en Salina Cruz 4" loading="lazy" />
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/5.jpeg" alt="Trabajadores y Productores en Movimiento en Salina Cruz 5" loading="lazy" />
+      </div>
+      <div class="carousel-slide">
+        <img src="assets/6.jpeg" alt="Trabajadores y Productores en Movimiento en Salina Cruz 6" loading="lazy" />
+      </div>
+    </div>
+
+    <div class="bloque-3-overlay" aria-hidden="true"></div>
+
+    <div class="bloque-3-content">
+      <div class="bloque-3-box">
+        <p class="bloque-3-eyebrow">TRABAJADORES Y PRODUCTORES EN MOVIMIENTO • SALINA CRUZ</p>
+        <h2 class="bloque-3-title">VINCÚLATE</h2>
+        <p class="bloque-3-desc">
+          Forma parte de la Delegación Municipal que impulsa la voz, el esfuerzo y las oportunidades de las trabajadoras, los trabajadores y los productores en Salina Cruz.
+        </p>
+        <a
+          href="https://trabajadoresyproductores.salinacruz.org"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-vincular-animado"
+        >
+          <span>Afíliate aquí</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="carousel-controls" role="tablist" aria-label="Cambiar fotografía">
+      <button type="button" class="carousel-dot active" data-index="0" aria-label="Fotografía 1"></button>
+      <button type="button" class="carousel-dot" data-index="1" aria-label="Fotografía 2"></button>
+      <button type="button" class="carousel-dot" data-index="2" aria-label="Fotografía 3"></button>
+      <button type="button" class="carousel-dot" data-index="3" aria-label="Fotografía 4"></button>
+      <button type="button" class="carousel-dot" data-index="4" aria-label="Fotografía 5"></button>
+      <button type="button" class="carousel-dot" data-index="5" aria-label="Fotografía 6"></button>
+    </div>
+  </section>
+
+  <!-- FOOTER SIMPLE -->
+  <footer class="footer-simple">
+    <a href="https://delegacionmpaltypmc.salinacruz.org" class="footer-logo-link" aria-label="Delegación Municipal de Trabajadores y Productores en Movimiento">
+      <img src="assets/logofull.svg" alt="Delegación Municipal de Trabajadores y Productores en Movimiento" class="footer-logo" />
+    </a>
+    <p class="footer-copy">
+      Ing. Hugo Álvarez Carbajal &bull; Delegado Municipal en Salina Cruz
+    </p>
+  </footer>
+
+  <script>
+    // ==========================================
+    // TARJETA FLOTANTE DE SECCIONES (HAMBURGUESA MÓVIL)
+    // ==========================================
+    const mobileMenuOpenBtn = document.getElementById('mobileMenuOpenBtn');
+    const mobileNavOverlay = document.getElementById('mobileNavOverlay');
+    const mobileNavCloseBtn = document.getElementById('mobileNavCloseBtn');
+    const navCardLinks = document.querySelectorAll('.nav-card-link');
+
+    function openMobileNavCard() {
+      if (!mobileNavOverlay) return;
+      mobileNavOverlay.classList.add('open');
+      mobileMenuOpenBtn?.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileNavCard() {
+      if (!mobileNavOverlay) return;
+      mobileNavOverlay.classList.remove('open');
+      mobileMenuOpenBtn?.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    mobileMenuOpenBtn?.addEventListener('click', openMobileNavCard);
+    mobileNavCloseBtn?.addEventListener('click', closeMobileNavCard);
+
+    mobileNavOverlay?.addEventListener('click', (e) => {
+      if (e.target === mobileNavOverlay) closeMobileNavCard();
+    });
+
+    navCardLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        closeMobileNavCard();
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileNavOverlay?.classList.contains('open')) {
+        closeMobileNavCard();
+      }
+    });
+
+    // ==========================================
+    // RESALTAR SECCIÓN ACTIVA EN NAVBAR
+    // ==========================================
+    const navLinks = document.querySelectorAll('.navbar-links a');
+    const sections = document.querySelectorAll('header[id], section[id]');
+
+    if ('IntersectionObserver' in window) {
+      const sectionObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              navLinks.forEach((link) => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+              });
+            }
+          });
+        },
+        { rootMargin: '-40% 0px -50% 0px' }
+      );
+      sections.forEach((sec) => sectionObserver.observe(sec));
+    }
+
+    // ==========================================
+    // TYPING RÁPIDO BLOQUE 2 + EFECTO DE SALTO
+    // ==========================================
+    const line1El = document.getElementById('typed-line-1');
+    const line2El = document.getElementById('typed-line-2');
+    const fraseInteractive = document.getElementById('fraseManifiestoInteractive');
+
+    const line1Text = "La cultura del esfuerzo que pone a";
+    const line2Prefix = "Salina Cruz ";
+    const highlightText = "en movimiento";
+
+    let typingStarted = false;
+
+    function runFastTyping() {
+      if (typingStarted || !line1El || !line2El) return;
+      typingStarted = true;
+
+      let i = 0;
+      const speed1 = 22;
+
+      function typeLine1() {
+        if (i < line1Text.length) {
+          line1El.textContent += line1Text.charAt(i);
+          i++;
+          setTimeout(typeLine1, speed1);
+        } else {
+          line1El.classList.add('done');
+          line2El.classList.remove('done');
+          typeLine2Prefix();
+        }
+      }
+
+      let j = 0;
+      const speed2 = 22;
+      const prefixSpan = document.createElement('span');
+      line2El.appendChild(prefixSpan);
+
+      function typeLine2Prefix() {
+        if (j < line2Prefix.length) {
+          prefixSpan.textContent += line2Prefix.charAt(j);
+          j++;
+          setTimeout(typeLine2Prefix, speed2);
+        } else {
+          const badge = document.createElement('span');
+          badge.className = 'en-movimiento';
+          line2El.appendChild(badge);
+          let k = 0;
+
+          function typeHighlight() {
+            if (k < highlightText.length) {
+              badge.textContent += highlightText.charAt(k);
+              k++;
+              setTimeout(typeHighlight, speed2);
+            } else {
+              line2El.classList.add('done');
+            }
+          }
+
+          typeHighlight();
+        }
+      }
+
+      typeLine1();
+    }
+
+    const bloque2Section = document.querySelector('.bloque-2');
+    if (bloque2Section && 'IntersectionObserver' in window) {
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              runFastTyping();
+              obs.disconnect();
+            }
+          });
+        },
+        { threshold: 0.25 }
+      );
+      obs.observe(bloque2Section);
+    } else {
+      runFastTyping();
+    }
+
+    fraseInteractive?.addEventListener('click', () => {
+      fraseInteractive.style.animation = 'none';
+      void fraseInteractive.offsetWidth;
+      fraseInteractive.style.animation = 'bouncePhrase 0.65s cubic-bezier(0.34, 1.56, 0.64, 1)';
+    });
+
+    // ==========================================
+    // CARRUSEL DE 6 FOTOS BLOQUE 3
+    // ==========================================
+    const slides = Array.from(document.querySelectorAll('#heroCarousel .carousel-slide'));
+    const dots = Array.from(document.querySelectorAll('.carousel-controls .carousel-dot'));
+    let currentSlide = 0;
+
+    function goToSlide(index) {
+      if (!slides.length) return;
+      slides[currentSlide]?.classList.remove('active');
+      dots[currentSlide]?.classList.remove('active');
+      currentSlide = (index + slides.length) % slides.length;
+      slides[currentSlide]?.classList.add('active');
+      dots[currentSlide]?.classList.add('active');
+    }
+
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        const idx = Number(dot.getAttribute('data-index'));
+        goToSlide(idx);
+      });
+    });
+
+    if (slides.length > 1) {
+      setInterval(() => {
+        goToSlide(currentSlide + 1);
+      }, 4200);
+    }
+  </script>
+</body>
+</html>

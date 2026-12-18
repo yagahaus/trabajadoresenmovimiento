@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manifiesto | Ing. Hugo César Álvarez Carbajal — Salina Cruz</title>
+  <meta
+    name="description"
+    content="Manifiesto del Ing. Hugo César Álvarez Carbajal, Delegado Municipal de Trabajadores y Productores en Movimiento en Salina Cruz, Oaxaca."
+  />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="author" content="Ing. Hugo César Álvarez Carbajal" />
+  <meta name="theme-color" content="#ff7700" />
+  <link rel="canonical" href="https://delegacionmpaltypmc.salinacruz.org/manifiesto.html" />
+
+  <!-- Favicon SVG en carpeta assets -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" sizes="any" />
+
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Trabajadores y Productores en Movimiento • Salina Cruz" />
+  <meta property="og:title" content="Manifiesto | Ing. Hugo César Álvarez Carbajal" />
+  <meta
+    property="og:description"
+    content="Amig@ salinacrucense: conoce mi historia, mi vocación productiva y mi compromiso con Salina Cruz."
+  />
+  <meta property="og:url" content="https://delegacionmpaltypmc.salinacruz.org/manifiesto.html" />
+  <meta property="og:image" content="https://delegacionmpaltypmc.salinacruz.org/assets/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Manifiesto | Ing. Hugo César Álvarez Carbajal" />
+  <meta
+    name="twitter:description"
+    content="Amig@ salinacrucense: conoce mi historia, mi vocación productiva y mi compromiso con Salina Cruz."
+  />
+  <meta name="twitter:image" content="https://delegacionmpaltypmc.salinacruz.org/assets/og-image.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --naranja-base: #ff7700;
+      --naranja-claro: #ffaa00;
+      --blanco: #ffffff;
+      --oscuro: #181818;
+      --font-main: 'Montserrat', sans-serif;
+      --font-mono: 'Space Mono', monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-main);
+      background-color: var(--blanco);
+      color: var(--oscuro);
+      overflow-x: hidden;
+      line-height: 1.65;
+    }
+
+    /* ==========================================
+       NAVBAR PERSONALIZADO: DEGRADADO NARANJA + GLOW CÁLIDO
+       ========================================== */
+    .navbar-custom {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1200;
+      width: min(94vw, 760px);
+      padding: 10px 26px;
+      border-radius: 9999px;
+      background: linear-gradient(90deg, #ff7700 0%, #ffaa00 100%);
+      border: 1px solid rgba(255, 248, 220, 0.55);
+      box-shadow:
+        0 0 18px rgba(255, 224, 130, 0.65),
+        0 0 34px rgba(255, 170, 0, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+
+    .navbar-custom:hover {
+      transform: translateX(-50%) scale(1.015);
+      box-shadow:
+        0 0 24px rgba(255, 250, 225, 0.92),
+        0 0 44px rgba(255, 200, 90, 0.72);
+    }
+
+    .navbar-left-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hamburger-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border: none;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      cursor: pointer;
+      padding: 0;
+      transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .hamburger-btn:hover {
+      transform: scale(1.08);
+      background: rgba(255, 255, 255, 0.34);
+      box-shadow: 0 0 12px rgba(255, 252, 220, 0.9);
+    }
+
+    .hamburger-btn svg {
+      width: 17px;
+      height: 17px;
+      display: block;
+    }
+
+    .navbar-brand {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+
+    .navbar-logo {
+      height: 36px;
+      width: auto;
+      display: block;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+    }
+
+    .navbar-brand:hover .navbar-logo {
+      transform: scale(1.1);
+      filter: drop-shadow(0 0 12px rgba(255, 252, 220, 0.95));
+    }
+
+    .navbar-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .navbar-links a {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      transition: background-color 0.25s ease, transform 0.25s ease, text-shadow 0.25s ease;
+    }
+
+    .navbar-links a:hover,
+    .navbar-links a.active {
+      background-color: rgba(255, 255, 255, 0.24);
+      transform: translateY(-1px);
+      text-shadow: 0 0 12px rgba(255, 252, 220, 0.95);
+    }
+
+    @media (max-width: 720px) {
+      .navbar-custom {
+        left: 16px;
+        transform: none;
+        width: fit-content;
+        max-width: calc(100vw - 32px);
+        padding: 7px 14px 7px 10px;
+        gap: 8px;
+      }
+      .navbar-custom:hover {
+        transform: scale(1.02);
+      }
+      .hamburger-btn {
+        display: inline-flex;
+      }
+      .navbar-logo {
+        height: 28px;
+      }
+      .navbar-links {
+        display: none;
+      }
+    }
+
+    /* ==========================================
+       TARJETA FLOTANTE CENTRADA DE SECCIONES (MÓVIL)
+       ========================================== */
+    .nav-card-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 2600;
+      background: rgba(15, 15, 15, 0.68);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.28s ease, visibility 0.28s ease;
+    }
+
+    .nav-card-overlay.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .nav-floating-card {
+      position: relative;
+      width: min(92vw, 380px);
+      background: linear-gradient(160deg, #ff7700 0%, #ffaa00 100%);
+      border: 2px solid rgba(255, 252, 220, 0.85);
+      border-radius: 28px;
+      padding: 36px 24px 32px;
+      box-shadow:
+        0 0 28px rgba(255, 224, 130, 0.8),
+        0 20px 50px rgba(0, 0, 0, 0.35);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      text-align: center;
+      transform: scale(0.92) translateY(10px);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-card-overlay.open .nav-floating-card {
+      transform: scale(1) translateY(0);
+    }
+
+    .nav-card-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      background: #ff7700;
+      color: #ffffff;
+      font-size: 1.45rem;
+      font-weight: 700;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 14px rgba(255, 250, 220, 0.75);
+      transition: transform 0.22s ease, background-color 0.22s ease;
+    }
+
+    .nav-card-close:hover {
+      transform: scale(1.1);
+      background: #ffffff;
+      color: #ff7700;
+    }
+
+    .nav-card-title {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 4px;
+    }
+
+    .nav-card-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nav-card-link {
+      width: 100%;
+      text-align: center;
+      font-family: var(--font-main);
+      font-weight: 800;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 9999px;
+      background: rgba(255, 255, 255, 0.14);
+      transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .nav-card-link:hover {
+      transform: scale(1.06) translateY(-2px);
+      background: #ffffff;
+      color: #ff7700;
+      box-shadow: 0 0 20px rgba(255, 255, 240, 0.95);
+    }
+
+    /* ==========================================
+       BLOQUE BLANCO: PERFIL GRANDE CENTRADO + MANIFIESTO
+       ========================================== */
+    .manifiesto-page {
+      background-color: #ffffff;
+      min-height: 100vh;
+      padding: 136px 24px 96px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .manifiesto-container {
+      width: 100%;
+      max-width: 860px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 44px;
+    }
+
+    .perfil-hero-card {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 22px;
+      padding: 36px 28px;
+      border-radius: 36px;
+      background: linear-gradient(180deg, #fffaf4 0%, #ffffff 100%);
+      border: 1px solid rgba(255, 119, 0, 0.22);
+      box-shadow: 0 14px 40px rgba(255, 119, 0, 0.12);
+    }
+
+    .perfil-ring-lg {
+      width: 176px;
+      height: 176px;
+      border-radius: 50%;
+      padding: 6px;
+      background: linear-gradient(135deg, #ff7700 0%, #ffaa00 55%, #ffe082 100%);
+      box-shadow:
+        0 0 26px rgba(255, 170, 0, 0.55),
+        0 14px 32px rgba(255, 119, 0, 0.24);
+      transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease;
+    }
+
+    .perfil-hero-card:hover .perfil-ring-lg {
+      transform: scale(1.06) rotate(2deg);
+      box-shadow:
+        0 0 36px rgba(255, 185, 60, 0.9),
+        0 18px 38px rgba(255, 119, 0, 0.32);
+    }
+
+    .perfil-avatar-lg {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      background-color: #ffffff;
+    }
+
+    .perfil-titulos {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .perfil-nombre-lg {
+      font-weight: 900;
+      font-size: clamp(1.85rem, 4.4vw, 3rem);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--oscuro);
+    }
+
+    .perfil-cargo-lg {
+      font-family: var(--font-mono);
+      font-size: clamp(0.88rem, 1.45vw, 1.1rem);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #ff7700;
+      max-width: 680px;
+    }
+
+    .perfil-subcargo {
+      font-size: clamp(0.95rem, 1.3vw, 1.08rem);
+      font-weight: 600;
+      color: #525252;
+    }
+
+    .manifiesto-carta {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      font-size: clamp(1.04rem, 1.45vw, 1.2rem);
+      color: #262626;
+    }
+
+    .manifiesto-saludo {
+      font-weight: 900;
+      font-size: clamp(1.35rem, 2.5vw, 1.95rem);
+      color: #ff7700;
+      letter-spacing: -0.01em;
+    }
+
+    .manifiesto-carta p {
+      text-align: left;
+    }
+
+    .manifiesto-carta strong {
+      color: #181818;
+      font-weight: 800;
+    }
+
+    .manifiesto-destacado {
+      color: #ff7700 !important;
+    }
+
+    .manifiesto-firma {
+      margin-top: 22px;
+      padding-top: 28px;
+      border-top: 2px solid rgba(255, 119, 0, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 6px;
+    }
+
+    .firma-atentamente {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #666666;
+    }
+
+    .firma-nombre {
+      font-weight: 900;
+      font-size: clamp(1.45rem, 2.8vw, 2.15rem);
+      color: #ff7700;
+      line-height: 1.15;
+    }
+
+    .firma-cargo {
+      font-family: var(--font-mono);
+      font-size: clamp(0.82rem, 1.2vw, 0.96rem);
+      font-weight: 700;
+      color: var(--oscuro);
+    }
+
+    .manifiesto-acciones {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .btn-manifiesto-glow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 17px 32px;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, #ff7700 0%, #ffaa00 100%);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: clamp(0.85rem, 1.25vw, 0.98rem);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow:
+        0 0 20px rgba(255, 170, 0, 0.6),
+        0 0 36px rgba(255, 119, 0, 0.45);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+    }
+
+    .btn-manifiesto-glow:hover {
+      transform: translateY(-3px) scale(1.04);
+      box-shadow:
+        0 0 28px rgba(255, 220, 120, 0.9),
+        0 0 46px rgba(255, 119, 0, 0.75);
+    }
+
+    .btn-secundario {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 16px 28px;
+      border-radius: 9999px;
+      background: #ffffff;
+      color: #ff7700;
+      border: 2px solid #ff7700;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      font-size: clamp(0.85rem, 1.25vw, 0.98rem);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-secundario:hover {
+      transform: translateY(-2px);
+      background: #fff6ec;
+    }
+
+    /* ==========================================
+       FOOTER SIMPLE FONDO #ff7700
+       ========================================== */
+    .footer-simple {
+      background-color: #ff7700;
+      border-top: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 64px 24px 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      text-align: center;
+    }
+
+    .footer-logo-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+
+    .footer-logo {
+      width: min(320px, 76vw);
+      height: auto;
+      display: block;
+      transform: scale(1.04);
+      filter:
+        drop-shadow(0 0 18px rgba(255, 253, 224, 0.7))
+        drop-shadow(0 0 36px rgba(255, 220, 130, 0.85));
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
+    }
+
+    .footer-logo-link:hover .footer-logo {
+      transform: scale(0.96);
+      filter:
+        drop-shadow(0 0 28px rgba(255, 255, 240, 0.98))
+        drop-shadow(0 0 48px rgba(255, 240, 180, 0.85));
+    }
+
+    .footer-copy {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: rgba(255, 255, 255, 0.9);
+      letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR PERSONALIZADO -->
+  <nav class="navbar-custom" aria-label="Navegación principal">
+    <div class="navbar-left-group">
+      <button
+        type="button"
+        id="mobileMenuOpenBtn"
+        class="hamburger-btn"
+        aria-label="Abrir menú de secciones"
+        aria-expanded="false"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="index.html#inicio" class="navbar-brand" aria-label="Inicio - Delegación Municipal de Trabajadores y Productores en Movimiento">
+        <img src="assets/logosmall.svg" alt="Hugo Álvarez - Delegación Municipal" class="navbar-logo" />
+      </a>
+    </div>
+
+    <div class="navbar-links">
+      <a href="index.html#inicio">Inicio</a>
+      <a href="manifiesto.html" class="active">Manifiesto</a>
+      <a href="index.html#vinculate">Vincúlate</a>
+    </div>
+  </nav>
+
+  <!-- TARJETA FLOTANTE CENTRADA DE SECCIONES (MÓVIL) -->
+  <div id="mobileNavOverlay" class="nav-card-overlay" role="dialog" aria-modal="true" aria-label="Menú de secciones">
+    <div class="nav-floating-card">
+      <button type="button" id="mobileNavCloseBtn" class="nav-card-close" aria-label="Cerrar menú">&times;</button>
+      <span class="nav-card-title">Secciones</span>
+      <div class="nav-card-list">
+        <a href="index.html#inicio" class="nav-card-link">Inicio</a>
+        <a href="manifiesto.html" class="nav-card-link">Manifiesto</a>
+        <a href="index.html#vinculate" class="nav-card-link">Vincúlate</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- BLOQUE BLANCO: PERFIL GRANDE + TÍTULOS + MANIFIESTO -->
+  <main class="manifiesto-page">
+    <article class="manifiesto-container">
+      <header class="perfil-hero-card">
+        <div class="perfil-ring-lg">
+          <img
+            src="assets/perfil.jpg"
+            alt="Ing. Hugo César Álvarez Carbajal"
+            class="perfil-avatar-lg"
+          />
+        </div>
+
+        <div class="perfil-titulos">
+          <h1 class="perfil-nombre-lg">Ing. Hugo César Álvarez Carbajal</h1>
+          <p class="perfil-cargo-lg">Delegado Municipal de Trabajadores y Productores en Movimiento</p>
+          <p class="perfil-subcargo">Salina Cruz, Oaxaca &bull; Movimiento Ciudadano</p>
+        </div>
+      </header>
+
+      <section class="manifiesto-carta" aria-label="Carta de manifiesto">
+        <p class="manifiesto-saludo">Amig@ salinacrucense:</p>
+
+        <p>
+          Soy <strong>Hugo César Álvarez Carbajal</strong>, nacido en el <strong class="manifiesto-destacado">Barrio Cantarranas</strong> de esta Ciudad y Puerto de <strong>Salina Cruz, Oaxaca</strong>. Hijo de un padre <strong>pescador camaronero</strong> y una madre <strong>ama de casa costurera</strong>, que con su amor y esfuerzo me dieron la oportunidad de estudiar una <strong>Ingeniería en el Instituto Tecnológico de Oaxaca</strong> y poder superarme.
+        </p>
+
+        <p>
+          Aprendí la <strong>cultura emprendedora</strong> autoempleándome con un pequeño negocio de productos de limpieza en el <strong>mercado Ignacio Zaragoza</strong>. Descubrí que mi vocación es <strong>administrar, generar fuentes de empleo y entregar cuentas claras</strong>.
+        </p>
+
+        <p>
+          Esa disciplina y mi perfil como ingeniero me llevaron a <strong>fundar mi propia empresa</strong>, donde he tenido el privilegio de generar el sustento para <strong>cientos de familias de la región</strong>, siempre impulsando <strong>labores altruistas de corazón</strong>.
+        </p>
+
+        <p>
+          Mi gremio me ha honrado eligiéndome como <strong>líder empresarial y de la construcción en la COPARMEX y la CMIC</strong>, espacios desde donde siempre hemos trabajado para <strong>mejorar las condiciones de las y los trabajadores</strong>, buscando el bienestar de nuestra gente.
+        </p>
+
+        <p>
+          Hoy asumo con responsabilidad la encomienda como <strong class="manifiesto-destacado">Delegado Municipal de Trabajadores y Productores en Movimiento en Salina Cruz</strong>, dentro de <strong>Movimiento Ciudadano</strong>. Con la firme convicción de que, desde la <strong>organización ciudadana y el sector productivo</strong>, podemos sumar esfuerzos, escucharnos de frente y construir <strong>espacios de diálogo</strong> que fortalezcan a quienes todos los días mueven la economía de nuestro puerto.
+        </p>
+
+        <p>
+          Seguiré caminando cerca de la gente, mi compromiso es <strong>acompañar, organizar y respaldar el esfuerzo de nuestras trabajadoras, trabajadores y productores</strong>. <strong>Lo he hecho y lo seguiré haciendo.</strong>
+        </p>
+
+        <footer class="manifiesto-firma">
+          <span class="firma-atentamente">Con respeto y compromiso</span>
+          <p class="firma-nombre">Ing. Hugo César Álvarez Carbajal</p>
+          <p class="firma-cargo">Delegado Municipal de Trabajadores y Productores en Movimiento &bull; Salina Cruz</p>
+        </footer>
+      </section>
+
+      <div class="manifiesto-acciones">
+        <a
+          href="https://trabajadoresyproductores.salinacruz.org"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-manifiesto-glow"
+        >
+          <span>Vincúlate aquí</span>
+        </a>
+        <a href="index.html#inicio" class="btn-secundario">
+          <span>Volver al inicio</span>
+        </a>
+      </div>
+    </article>
+  </main>
+
+  <!-- FOOTER SIMPLE -->
+  <footer class="footer-simple">
+    <a href="https://delegacionmpaltypmc.salinacruz.org" class="footer-logo-link" aria-label="Delegación Municipal de Trabajadores y Productores en Movimiento">
+      <img src="assets/logofull.svg" alt="Delegación Municipal de Trabajadores y Productores en Movimiento" class="footer-logo" />
+    </a>
+    <p class="footer-copy">
+      Ing. Hugo Álvarez Carbajal &bull; Delegado Municipal en Salina Cruz
+    </p>
+  </footer>
+
+  <script>
+    const mobileMenuOpenBtn = document.getElementById('mobileMenuOpenBtn');
+    const mobileNavOverlay = document.getElementById('mobileNavOverlay');
+    const mobileNavCloseBtn = document.getElementById('mobileNavCloseBtn');
+    const navCardLinks = document.querySelectorAll('.nav-card-link');
+
+    function openMobileNavCard() {
+      if (!mobileNavOverlay) return;
+      mobileNavOverlay.classList.add('open');
+      mobileMenuOpenBtn?.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileNavCard() {
+      if (!mobileNavOverlay) return;
+      mobileNavOverlay.classList.remove('open');
+      mobileMenuOpenBtn?.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    mobileMenuOpenBtn?.addEventListener('click', openMobileNavCard);
+    mobileNavCloseBtn?.addEventListener('click', closeMobileNavCard);
+
+    mobileNavOverlay?.addEventListener('click', (e) => {
+      if (e.target === mobileNavOverlay) closeMobileNavCard();
+    });
+
+    navCardLinks.forEach((link) => {
+      link.addEventListener('click', () => {
+        closeMobileNavCard();
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileNavOverlay?.classList.contains('open')) {
+        closeMobileNavCard();
+      }
+    });
+  </script>
+</body>
+</html>
